@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ansarisuhel4505.github.io/sitemap.xml
